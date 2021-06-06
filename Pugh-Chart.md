@@ -1,2 +1,2 @@
-*** Assign Weightage For Stated Objectives**
+* Assign Weightage For Stated Objectives
  
