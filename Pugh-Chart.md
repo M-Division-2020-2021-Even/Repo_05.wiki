@@ -11,10 +11,10 @@
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Portability|  |  |  |  |
-|Cost|   |  |    |  |
-|Safety|  |   |  |  |
-|Weight|  |   |   |   |
+|Portability| Datum |  |  |  |
+|Cost|Datum   |  |    |  |
+|Safety|Datum|   |  |  |
+|Weight|Datum  |   |   |   |
 |+ Score|  |  |  |  |
 |- Score|  |  |  |  |
 |Total Score|  |  |  |  |
